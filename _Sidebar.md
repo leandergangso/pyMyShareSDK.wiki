@@ -1,4 +1,4 @@
-(Home)[https://github.com/LeanderGangso/pyMyShareAPI/wiki/_new?wiki%5Bname%5D=Home]
+(Home)[https://github.com/LeanderGangso/pyMyShareAPI/wiki]
 
 ## Must read
 * Waiting on API
