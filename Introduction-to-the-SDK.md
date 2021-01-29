@@ -1,6 +1,8 @@
 ## Setup process
 
-This example will show you how to setup your...
+This example will show you how to setup your first instance.
+
+> You will need to have gotten a TOKEN from MyShare API in order to use this library.
 
 ```python
 import pyMyShareSDK
@@ -11,7 +13,15 @@ TOKEN = os.environ('TOKEN')
 
 # create instance of PMS
 pms = pyMyShareSDK.PMS(TOKEN, ...)
+
+# make a call to the API
+pms.METHOD_NAME(parameter, ...)
+
+# get last call result
+result = pms.last_result()
 ```
+
+> Tip: use [MCP](https://github.com/LeanderGangso/mcp) to help manage local environment variables.
 
 ## Whats next?
 
