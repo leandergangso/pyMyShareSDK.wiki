@@ -35,7 +35,7 @@ Explanations for the different features and components the PMS has.
 Contains all of the different resources and pages that holds information that is relative  
 to this library.
 
-### Examples Explained
+### Examples
 
 All types of examples that can be used to help visualize how the library works.  
 You are free to create and add you own examples, and add it to the existing example-page!
