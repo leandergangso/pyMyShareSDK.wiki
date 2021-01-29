@@ -1,6 +1,17 @@
 ## Setup process
 
-...
+This example will show you how to setup your...
+
+```python
+import pyMyShareSDK
+import os
+
+# get TOKEN from environment
+TOKEN = os.environ('TOKEN')
+
+# create instance of PMS
+pms = pyMyShareSDK.PMS(TOKEN, ...)
+```
 
 ## Whats next?
 
@@ -8,7 +19,4 @@ Have you already [installed](https://github.com/LeanderGangso/pyMyShareSDK/wiki/
 
 You can go ahead and check out any of these pages:
 
-- [Types of methods](https://github.com/LeanderGangso/pyMyShareSDK/wiki/types-of-methods)
-- [FAQ](https://github.com/LeanderGangso/pyMyShareSDK/wiki/faq)
-- [Ask for help](https://github.com/LeanderGangso/pyMyShareSDK/wiki/Ask-for-help)
-- [Official API docs](#official-api-docs)
+- ...
