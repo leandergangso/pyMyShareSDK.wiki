@@ -1,6 +1,6 @@
 ## Choose your method
 
-You can install the MSDK through `pip` or with `git clone`.
+You can install the *MSDK* through `pip` or with `git clone`.
 
 1. PIP (recommended)
 
