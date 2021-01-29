@@ -4,6 +4,8 @@
 
 ## Whats next?
 
+Have you already [installed](https://github.com/LeanderGangso/pyMyShareSDK/wiki/installation) the library?
+
 You can go ahead and check out any of these pages:
 
 - [Types of methods](https://github.com/LeanderGangso/pyMyShareSDK/wiki/types-of-methods)
