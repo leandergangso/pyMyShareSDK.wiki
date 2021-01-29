@@ -2,9 +2,16 @@
 
 ## Must read
 1. [Installation](https://github.com/LeanderGangso/pyMyShareAPI/wiki/installation)
+1. [Introduction to the SDK](https://github.com/LeanderGangso/pyMyShareAPI/wiki/introduction-to-the-sdk)
 
-## Features
+## PMS Features
 1. Waiting on API
+
+## Code Resources
+1. [MyShare API](https://api.myshare.today)
+1. [Telegram Group](https://t.me/pymysharesdk)
 
 ## Examples
-1. Waiting on API
+1. [Setup example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/setup-example)
+1. [Beginner example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/beginner-example)
+1. [Advanced example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/advanced-example)
