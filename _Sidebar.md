@@ -3,6 +3,7 @@
 ## Must read
 1. [Installation](https://github.com/LeanderGangso/pyMyShareAPI/wiki/installation)
 1. [Introduction to the SDK](https://github.com/LeanderGangso/pyMyShareAPI/wiki/introduction-to-the-sdk)
+1. [Getting help](https://github.com/LeanderGangso/pyMyShareSDK#getting-help)
 
 ## PMS Features
 1. Waiting on API
