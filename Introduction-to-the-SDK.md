@@ -11,14 +11,14 @@ import os
 # get TOKEN from environment
 TOKEN = os.environ('TOKEN')
 
-# create instance of MSDK
-msdk = pyMyShareSDK.MSDK(TOKEN, ...)
+# create instance of MySDK
+mysdk = pyMyShareSDK.MySDK(TOKEN, ...)
 
 # make a call to the API
-msdk.METHOD_NAME(parameter, ...)
+mysdk.METHOD_NAME(parameter, ...)
 
 # get last call result
-result = msdk.last_result()
+result = mysdk.last_result()
 ```
 
 > Tip: use [MCP](https://github.com/LeanderGangso/mcp) to help manage local environment variables.
