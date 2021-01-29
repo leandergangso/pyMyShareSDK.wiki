@@ -3,8 +3,7 @@
 ## About this Wiki
 
 I would like to use this Wiki as our official documentation for this open source library.  
-I have seen repo's with really long README and would like to avoid that, seeing as the README  
-should be used as an entry and short description to the project, not for the documentation.
+I have seen repo's with really long README and would like to avoid that, seeing as the README in my opinion should be used as an entry and short description to the project, not for a big documentation.
 
 I also like the idea that this Wiki is open for EVERYBODY to EDIT, as we together can create  
 an even better documentation to help ourselves and others in the same process.
