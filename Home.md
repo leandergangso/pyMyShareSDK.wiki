@@ -37,6 +37,5 @@ to this library.
 
 ### Examples Explained
 
-All types of examples that can be used to help visualize how the library works.
-
-> You are free to create and add you own examples here as well!
+All types of examples that can be used to help visualize how the library works.  
+You are free to create and add you own examples, and add it to the existing example-page!
