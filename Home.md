@@ -1,4 +1,4 @@
-# Welcome to the [MSDK](https://github.com/LeanderGangso/pyMyShareSDK "pyMyShareSDK") Wiki!
+# Welcome to the [MySDK](https://github.com/LeanderGangso/pyMyShareSDK "pyMyShareSDK") Wiki!
 
 ## About this Wiki
 
@@ -25,9 +25,9 @@ It is organized to the best of our ability and follows certain rules:
 
 Introductory articles, FQA and often used pages.
 
-### MSDK Features
+### MySDK Features
 
-Explanations for the different features and components the MSDK has.
+Explanations for the different features and components the MySDK has.
 
 ### Code Resources
 
