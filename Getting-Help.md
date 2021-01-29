@@ -1,3 +1,0 @@
-## Ask for Help
-
-You can choose one of the following ...
