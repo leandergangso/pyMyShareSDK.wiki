@@ -17,5 +17,5 @@
 1. [Beginner example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/beginner-example)
 1. [Advanced example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/advanced-example)
 
-#### Note:
+**Note:**  
 *link* will take to out of the wiki.
