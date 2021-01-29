@@ -1,1 +1,1 @@
-Wiki of [pyMyShareAPI](https://github.com/LeanderGangso/pyMyShareAPI) Copyright &copy; 2021 [LeanderGangso](https://github.com/LeanderGangso)
+Wiki of [pyMyShareSDK](https://github.com/LeanderGangso/pyMyShareSDK) Copyright &copy; 2021 [LeanderGangso](https://github.com/LeanderGangso)
