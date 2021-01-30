@@ -9,4 +9,7 @@
 ----
 
 ### Test
-This method is a test method...
+This is a get method.
+
+### Test2
+This is a post method.
