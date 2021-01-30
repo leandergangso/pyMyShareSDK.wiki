@@ -5,7 +5,7 @@
 1. [Introduction to the SDK](https://github.com/LeanderGangso/pyMyShareAPI/wiki/introduction-to-the-sdk)
 1. [Getting help](https://github.com/LeanderGangso/pyMyShareSDK#getting-help) - *link*
 
-## MSDK Features
+## MySDK Features
 1. Waiting on API
 
 ## Code Resources
