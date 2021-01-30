@@ -12,7 +12,7 @@ an even better documentation to help others and ourselves in the same process.
 ## Contributing to this Wiki
 
 If you stumble upon a part of the Wiki that is unclear or missing important points, please go  
-ahead edit the file yourself, or message us on our [Telegram Group](t.me/pymysharesdk).
+ahead edit the file yourself, or message us on our [Telegram Group](https://t.me/pymysharesdk).
 
 This Wiki will **always** be open for everybody to use and change, as we want to provide the  
 best possible documentation for our SDK as possible.
