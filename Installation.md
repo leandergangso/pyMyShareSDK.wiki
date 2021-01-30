@@ -7,7 +7,7 @@ You can install the *MySDK* through `pip` or with `git clone`.
 ```bash
 cd YOUR_PROJECT_FOLDER
 source YOUR_ENVIRONMENT
-pip install pyMyShareSDK
+pip install MySDK
 ```
 
 2. GIT Clone
