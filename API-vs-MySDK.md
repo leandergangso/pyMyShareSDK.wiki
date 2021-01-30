@@ -35,5 +35,5 @@ TOKEN = os.environ('TOKEN')
 ms = mysdk.MySDK(TOKEN)
 
 # create job
-status = ms.create_job("EMAIL", "PASSWORD")
+status = ms.create_job("NAME", "DATE")
 ```
