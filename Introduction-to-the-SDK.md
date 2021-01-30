@@ -12,13 +12,13 @@ import os
 TOKEN = os.environ('TOKEN')
 
 # create instance of MySDK
-mys = mysdk.MySDK(TOKEN, ...)
+ms = mysdk.MySDK(TOKEN, ...)
 
 # make a call to the API
-mys.METHOD_NAME(parameter, ...)
+ms.METHOD_NAME(parameter, ...)
 
 # get last call result
-result = mys.last_result()
+result = ms.last_result()
 ```
 
 > Tip: use [MCP](https://github.com/LeanderGangso/mcp) to help manage local environment variables.
