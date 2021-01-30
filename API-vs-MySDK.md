@@ -1,6 +1,4 @@
-## What this library helps with
-
-Here you will see two code blocks. The first one is what you would have had to type if you used the API dirrectly, while the second is what you need to write with the MySDK library.
+## Comparing workflow
 
 With pure API:
 ```python
