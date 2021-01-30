@@ -18,4 +18,4 @@
 1. [Advanced example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/advanced-example)
 
 **Note:**  
-*link* will take to out of the wiki.
+*link*s will take you out of this wiki.
