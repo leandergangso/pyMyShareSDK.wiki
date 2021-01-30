@@ -10,16 +10,16 @@ TOKEN = os.environ("TOKEN")
 
 # setup url's
 base_url = f"https://api.myshare.today/key={TOKEN}"
-user_login_url = "/userLogin"
+create_job_url = "/createJob"
 
 # create data obj
 data = {
-    "username": "EMAIL",
-    "pass": "PASSWORD"
+    "name": "VALUE",
+    "date": "DATETIME"
 }
 
 # do request
-res = requests.post(base_url+user_login_url, json=data)
+res = requests.post(base_url+create_job_url, json=data)
 
 # get retured json
 user = res.json()
@@ -35,5 +35,5 @@ TOKEN = os.environ('TOKEN')
 ms = mysdk.MySDK(TOKEN)
 
 # create user obj
-user = ms.user_login("EMAIL", "PASSWORD")
+user = ms.create_job("EMAIL", "PASSWORD")
 ```
