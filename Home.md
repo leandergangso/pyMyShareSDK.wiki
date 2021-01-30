@@ -20,7 +20,7 @@ best possible documentation for our SDK as possible.
 ## Structure of this Wiki
 
 The sidebar is located on the right, here you can find all of the different pages for our Wiki.  
-It is organized to the best of our ability and follows certain rules:
+It is organized to the best of our ability and follows certain logic:
 
 ### Must read
 
