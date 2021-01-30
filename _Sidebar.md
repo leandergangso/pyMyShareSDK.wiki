@@ -6,7 +6,7 @@
 1. [Getting help](https://github.com/LeanderGangso/pyMyShareSDK#getting-help) - *link*
 
 ## MySDK Features
-1. Waiting on API
+1. [Method List](https://github.com/LeanderGangso/pyMyShareSDK/wiki/method-list)
 
 ## Code Resources
 1. [MyShare API](https://api.myshare.today) - *link*
