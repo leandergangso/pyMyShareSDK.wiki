@@ -5,20 +5,20 @@ This example will show you how to setup your first instance.
 > You will need to have gotten a TOKEN from MyShare API in order to use this library.
 
 ```python
-import pyMyShareSDK
+import mysdk
 import os
 
 # get TOKEN from environment
 TOKEN = os.environ('TOKEN')
 
 # create instance of MySDK
-mysdk = pyMyShareSDK.MySDK(TOKEN, ...)
+mys = mysdk.MySDK(TOKEN, ...)
 
 # make a call to the API
-mysdk.METHOD_NAME(parameter, ...)
+mys.METHOD_NAME(parameter, ...)
 
 # get last call result
-result = mysdk.last_result()
+result = mys.last_result()
 ```
 
 > Tip: use [MCP](https://github.com/LeanderGangso/mcp) to help manage local environment variables.
