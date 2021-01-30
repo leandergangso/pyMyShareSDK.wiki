@@ -13,10 +13,10 @@ ms = mysdk.MySDK(TOKEN)
 # create user obj
 user = ms.user_login("EMAIL", "PASSWORD")
 
-# get user's jobs
+# get user jobs
 job_list = ms.get_jobs(user)
 
-# print user list's
+# print user list for each job
 for job in job_list:
     print(ms.get_users(job.id))
 
