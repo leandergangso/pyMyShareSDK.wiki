@@ -1,6 +1,6 @@
 ## Use case
 
-This program will look for all your jobs on MyShare and print a list of users for each job who has signed on for that job.
+This program will take a user and get all their jobs, then get a list of users for each job.
 
 ```python
 import mysdk
@@ -21,7 +21,7 @@ for job in job_list:
     print(ms.get_users(job.id))
 
 # output: 
-["firstname lastname", "name2"]
-["firstname lastname", "name2"]
+["name1", "name2"] # job.1
+["name1", "name2"] # job.2
 ```
 
