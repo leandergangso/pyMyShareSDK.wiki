@@ -16,9 +16,6 @@ ms = mysdk.MySDK(TOKEN, ...)
 
 # make a call to the API
 ms.METHOD_NAME(parameter, ...)
-
-# get last call result
-result = ms.last_result()
 ```
 
 > Tip: use [MCP](https://github.com/LeanderGangso/mcp) to help manage local environment variables.
