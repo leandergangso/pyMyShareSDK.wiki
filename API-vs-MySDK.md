@@ -22,7 +22,7 @@ data = {
 res = requests.post(base_url+create_job_url, json=data)
 
 # get retured json
-user = res.json()
+status = res.json()
 ```
 
 With MySDK:
@@ -35,5 +35,5 @@ TOKEN = os.environ('TOKEN')
 ms = mysdk.MySDK(TOKEN)
 
 # create user obj
-user = ms.create_job("EMAIL", "PASSWORD")
+status = ms.create_job("EMAIL", "PASSWORD")
 ```
