@@ -20,12 +20,8 @@ ms.METHOD_NAME(parameter, ...)
 
 > Tip: use [MCP](https://github.com/LeanderGangso/mcp) to help manage local environment variables.
 
-We recommend you to check out the full [method list](https://github.com/LeanderGangso/pyMyShareSDK/wiki/Method-List), to see all the available methods.
-
 ## Whats next?
 
-Have you already [installed](https://github.com/LeanderGangso/pyMyShareSDK/wiki/installation) the library?
+- Have you already [installed](https://github.com/LeanderGangso/pyMyShareSDK/wiki/installation) the library?
 
-You can go ahead and check out any of these pages:
-
-- ...
+- We recommend you to check out the full [method list](https://github.com/LeanderGangso/pyMyShareSDK/wiki/Method-List), to see all the available methods.
