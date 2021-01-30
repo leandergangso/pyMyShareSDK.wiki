@@ -14,6 +14,7 @@
 
 ## Examples
 1. [Basic example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/basic-example)
+1. [API vs MySDK](https://github.com/LeanderGangso/pyMyShareAPI/wiki/api-vs-mysdk)
 
 **Note:**  
 *link*'s will take you out of this wiki.
