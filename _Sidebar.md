@@ -13,7 +13,8 @@
 1. [Telegram Group](https://t.me/pymysharesdk) - *link*
 
 ## Examples
-1. [Working example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/working-example)
+1. [Basic example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/basic-example)
+1. [Smart example](https://github.com/LeanderGangso/pyMyShareAPI/wiki/smart-example)
 
 **Note:**  
 *link*'s will take you out of this wiki.
