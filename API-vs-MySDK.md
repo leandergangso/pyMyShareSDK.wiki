@@ -34,6 +34,6 @@ import os
 TOKEN = os.environ('TOKEN')
 ms = mysdk.MySDK(TOKEN)
 
-# create user obj
+# create job
 status = ms.create_job("EMAIL", "PASSWORD")
 ```
