@@ -9,7 +9,7 @@ import os, json
 TOKEN = os.environ("TOKEN")
 
 # setup url's
-base_url = "https://api.myshare.today"
+base_url = f"https://api.myshare.today/key={TOKEN}"
 user_login_url = "/userLogin"
 
 # create data obj
