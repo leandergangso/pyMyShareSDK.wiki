@@ -1,6 +1,6 @@
 ## [Home](https://github.com/LeanderGangso/pyMyShareAPI/wiki)
 
-## Must read
+## Must Read
 - [Installation](https://github.com/LeanderGangso/pyMyShareAPI/wiki/installation)
 - [Introduction to the SDK](https://github.com/LeanderGangso/pyMyShareAPI/wiki/introduction-to-the-sdk)
 - [Getting help](https://github.com/LeanderGangso/pyMyShareSDK#getting-help) - *link*
