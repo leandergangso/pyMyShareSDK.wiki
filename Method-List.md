@@ -1,10 +1,18 @@
-## Get methods
+## Get information
 
 - [Test](#test)
 
-## Post methods
+## Create or add information
 
 - [Test2](#test2)
+
+## Edit information
+
+- ...
+
+## Delete information
+
+- ...
 
 ----
 
