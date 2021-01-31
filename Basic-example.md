@@ -21,7 +21,7 @@ for job in job_list:
     print(ms.get_users(job.id))
 
 # output: 
-["name1", "name2"] # job.1
-["name1", "name2"] # job.2
+["name1", "name6"] # job.1
+["name4", "name2"] # job.2
 ```
 
