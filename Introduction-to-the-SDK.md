@@ -2,7 +2,7 @@
 
 This example will show you how to setup your first instance.
 
-> You will need to have gotten a TOKEN from MyShare API or use *DEV_TEST* as the TOKEN for testing.
+> You will need to have gotten a TOKEN from MyShare API or use *DEV_TEST* as the TOKEN for testing with dummy results.
 
 ```python
 import mysdk
