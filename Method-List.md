@@ -1,4 +1,4 @@
-## Navigation
+# Navigation
 - [Get information](#get-information)
 - [Create or add information](#create-or-add-information)
 - [Edit information](#edit-information)
@@ -17,8 +17,8 @@
 - ...
 
 ----
-### Method List
-----
+
+# Method List
 
 ### Test
 This is a get method.
