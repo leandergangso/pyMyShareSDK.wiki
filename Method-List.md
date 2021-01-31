@@ -15,6 +15,7 @@
 - ...
 
 ----
+----
 
 ### Test
 This is a get method.
