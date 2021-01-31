@@ -1,13 +1,13 @@
 # Navigation
 - [Get information](#get-information)
-- [Create or add information](#create-or-add-information)
+- [Add information](#add-information)
 - [Edit information](#edit-information)
 - [Delete information](#delete-information)
 
 ## Get information
 - [Test](#test)
 
-## Create or add information
+## Add information
 - [Test2](#test2)
 
 ## Edit information
