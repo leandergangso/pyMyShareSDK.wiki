@@ -1,3 +1,6 @@
+<!-- https://tableconvert.com/ use this webpage to create you tables. -->
+<!-- you can copy the tables and import them on the webpage to edit! -->
+
 # Navigation
 
 - [Select](#select) - search for data
@@ -26,10 +29,11 @@
 
 ### create_job
 
-| Parameter             | Type      | Required | Description                                                            |
-|-----------------------|-----------|----------|------------------------------------------------------------------------|
-| leander               | String    | Yes      | Valid leader on MyShare                                                |
-| name                  | String    | Yes      | Name of new job                                                        |
-| start_date            | String    | Yes      | Start date of job                                                      |
-| end_date              | String    | Optional | End date of job                                                        |
-| participant_limit     | String    | Optional | Amount of users allowed on job                                         |
+| **Parameter**     | **Type** | **Required** | **Discription**                         |
+|-------------------|----------|--------------|-----------------------------------------|
+| leader            | String   | Yes          | Valid leader name on MyShare            |
+| name              | String   | Yes          | Name of new job                         |
+| start_date        | Datetime | Yes          | Start date and time for job             |
+| end_date          | Datetime | Optional     | End date for job                        |
+| participant_limit | Int      | Optional     | Amount of users allowed/required on job |
+
