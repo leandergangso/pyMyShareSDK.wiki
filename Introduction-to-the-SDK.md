@@ -2,7 +2,8 @@
 
 This example will show you how to setup your first instance.
 
-> You will need to have gotten a TOKEN from MyShare API or use *DEV_TEST* as the TOKEN for testing with dummy results.
+> You will need to have gotten a TOKEN from MyShare API.  
+> Tip: use *MySDK* as a dummy TOKEN for testing.
 
 ```python
 import mysdk
@@ -12,10 +13,7 @@ import os
 TOKEN = os.environ('TOKEN')
 
 # create instance of MySDK
-ms = mysdk.MySDK(TOKEN, ...)
-
-# make a call to the API
-ms.METHOD_NAME(parameter, ...)
+ms = mysdk.MySDK(TOKEN)
 ```
 
 > Tip: use [MCP](https://github.com/LeanderGangso/mcp) to help manage local environment variables.
