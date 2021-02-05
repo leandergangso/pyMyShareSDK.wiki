@@ -1,19 +1,19 @@
 # Navigation
-- [Get information](#get-information)
-- [Add information](#add-information)
-- [Edit information](#edit-information)
-- [Delete information](#delete-information)
+- [Select](#select) - search for data
+- [Insert](#insert) - add/create data
+- [Update](#update) - edit data
+- [Delete](#delete) - delete data
 
-## Get information
+## Select
 - [Test](#test)
 
-## Add information
+## Insert
 - [Test2](#test2)
 
-## Edit information
+## Update
 - ...
 
-## Delete information
+## Delete
 - ...
 
 ----
