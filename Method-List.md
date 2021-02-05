@@ -11,6 +11,8 @@
 
 > Tip: you can also search by using the browsers builtin "find" (ctrl+f).
 
+---
+
 ## Select
 
 - [create_Job](#create_Job)
@@ -27,6 +29,8 @@
 
 - ...
 
+---
+
 ## Method List
 
 ### create_job
@@ -40,6 +44,8 @@ Use this method to create a new job. On success, the [Job](#job) object is retur
 | start_date        | Datetime | Yes          | Start date and time for job             |
 | end_date          | Datetime | Optional     | End date for job                        |
 | participant_limit | Int      | Optional     | Amount of users allowed/required on job |
+
+---
 
 ## Type List
 
