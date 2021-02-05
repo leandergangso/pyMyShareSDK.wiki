@@ -1,4 +1,4 @@
-## Choose your method
+# Choose your method
 
 You can install/upgrade the *MySDK* package with:
 

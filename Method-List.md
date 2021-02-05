@@ -1,27 +1,30 @@
 # Navigation
+
 - [Select](#select) - search for data
 - [Insert](#insert) - add/create data
 - [Update](#update) - edit data
 - [Delete](#delete) - delete data
 
 ## Select
-- [Test](#test)
+
+### create_job()
+
+| Parameter             | Type      | Required | Description                                                            |
+|-----------------------|-----------|----------|------------------------------------------------------------------------|
+| leander               | String    | Yes      | Valid leader on MyShare                                                |
+| name                  | String    | Yes      | Name of new job                                                        |
+| start_date            | String    | Yes      | Start date of job                                                      |
+| end_date              | String    | Optional | End date of job                                                        |
+| participant_limit     | String    | Optional | Amount of users allowed on job                                         |
 
 ## Insert
-- [Test2](#test2)
+
+- ...
 
 ## Update
+
 - ...
 
 ## Delete
+
 - ...
-
-----
-
-# Method List
-
-### Test
-This is a get method.
-
-### Test2
-This is a post method.

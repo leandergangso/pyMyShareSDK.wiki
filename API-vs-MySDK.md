@@ -1,9 +1,10 @@
-## Comparing workflow
+# Comparing workflow
 
-With pure API:
+With API:
+
 ```python
+import os
 import requests
-import os, json
 
 # get TOKEN
 TOKEN = os.environ("TOKEN")
@@ -18,22 +19,25 @@ data = {
     "date": "DATETIME"
 }
 
-# do request
+# make request
 res = requests.post(base_url+create_job_url, json=data)
 
 # get retured json
-status = res.json()
+result = res.json()
 ```
 
 With MySDK:
+
 ```python
 import mysdk
 import os
 
-# init instance
+# get TOKEN
 TOKEN = os.environ('TOKEN')
+
+# init instance
 ms = mysdk.MySDK(TOKEN)
 
 # create job
-status = ms.create_job("NAME", "DATE")
+result = ms.create_job("NAME", "DATE")
 ```
