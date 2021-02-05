@@ -31,6 +31,8 @@
 
 ### create_job
 
+Use this method to create a new job. On success, the [Job]() object is returned.
+
 | **Parameter**     | **Type** | **Required** | **Discription**                         |
 |-------------------|----------|--------------|-----------------------------------------|
 | leader            | String   | Yes          | Valid leader name on MyShare            |
@@ -38,3 +40,18 @@
 | start_date        | Datetime | Yes          | Start date and time for job             |
 | end_date          | Datetime | Optional     | End date for job                        |
 | participant_limit | Int      | Optional     | Amount of users allowed/required on job |
+
+## Type List
+
+### Job
+
+This object represents a job.
+
+| **Parameter** | **Type** | **Discription**                 |
+|---------------|----------|---------------------------------|
+| id            | Integer  | Unique identifier for this job. |
+| name          | String   | Name of the job                 |
+| start_date    | Datetime | Start date for job.             |
+| end_date      | Datetime | End date for job.               |
+| hours         | Datetime | The total length of job.        |
+
