@@ -34,7 +34,7 @@ More info about each:
 
 ## Method List
 
-All methods are in lowercase with_a_underscore between words.
+All methods are in lowercase with a_underscore between words.
 
 ### create_job
 
