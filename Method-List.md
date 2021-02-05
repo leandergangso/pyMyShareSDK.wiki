@@ -33,6 +33,8 @@
 
 ## Method List
 
+All methods are in lowercase with_a_underscore between words.
+
 ### create_job
 
 Use this method to create a new job. On success, the [Job](#job) object is returned.
@@ -49,6 +51,8 @@ Use this method to create a new job. On success, the [Job](#job) object is retur
 
 ## Type List
 
+All mentioned types are represented as JSON-objects.
+
 ### Job
 
 This object represents a job.
@@ -60,4 +64,3 @@ This object represents a job.
 | start_date    | Datetime | Start date for job.             |
 | end_date      | Datetime | End date for job.               |
 | hours         | Datetime | The total length of job.        |
-
