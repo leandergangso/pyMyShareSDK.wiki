@@ -9,7 +9,7 @@
 - [Delete](#delete) - delete data
 - [Method List](#method-list)
 
-> Tip: you can also search by using the browsers builtin "find".
+> Tip: you can also search by using the browsers builtin "find" (ctrl+f).
 
 ## Select
 
@@ -38,4 +38,3 @@
 | start_date        | Datetime | Yes          | Start date and time for job             |
 | end_date          | Datetime | Optional     | End date for job                        |
 | participant_limit | Int      | Optional     | Amount of users allowed/required on job |
-
