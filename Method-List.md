@@ -31,7 +31,7 @@
 
 ### create_job
 
-Use this method to create a new job. On success, the [Job]() object is returned.
+Use this method to create a new job. On success, the [Job](#job) object is returned.
 
 | **Parameter**     | **Type** | **Required** | **Discription**                         |
 |-------------------|----------|--------------|-----------------------------------------|
