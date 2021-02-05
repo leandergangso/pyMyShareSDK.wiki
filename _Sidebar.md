@@ -6,7 +6,7 @@
 - [Getting help](https://github.com/LeanderGangso/pyMyShareSDK#getting-help) - *link*
 
 ## MySDK Features
-- [Method List](https://github.com/LeanderGangso/pyMyShareSDK/wiki/method-list)
+- [Methods & Types](https://github.com/LeanderGangso/pyMyShareSDK/wiki/Methods-&-Types)
 
 ## Code Resources
 - [MyShare API](https://api.myshare.today) - *link*
