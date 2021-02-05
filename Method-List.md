@@ -9,6 +9,8 @@
 - [Delete](#delete) - delete data
 - [Method List](#method-list)
 
+> Tip: you can also search by using the browsers builtin "find".
+
 ## Select
 
 - [create_Job](#create_Job)
