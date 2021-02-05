@@ -7,15 +7,7 @@
 
 ## Select
 
-### create_job()
-
-| Parameter             | Type      | Required | Description                                                            |
-|-----------------------|-----------|----------|------------------------------------------------------------------------|
-| leander               | String    | Yes      | Valid leader on MyShare                                                |
-| name                  | String    | Yes      | Name of new job                                                        |
-| start_date            | String    | Yes      | Start date of job                                                      |
-| end_date              | String    | Optional | End date of job                                                        |
-| participant_limit     | String    | Optional | Amount of users allowed on job                                         |
+- [createJob](#createJob)
 
 ## Insert
 
@@ -28,3 +20,15 @@
 ## Delete
 
 - ...
+
+## Method List
+
+### create_job
+
+| Parameter             | Type      | Required | Description                                                            |
+|-----------------------|-----------|----------|------------------------------------------------------------------------|
+| leander               | String    | Yes      | Valid leader on MyShare                                                |
+| name                  | String    | Yes      | Name of new job                                                        |
+| start_date            | String    | Yes      | Start date of job                                                      |
+| end_date              | String    | Optional | End date of job                                                        |
+| participant_limit     | String    | Optional | Amount of users allowed on job                                         |
