@@ -24,7 +24,7 @@ More info about each:
 
 - [create_job](#create_job)
 
-<br><br>
+<br>
 
 ## Available Types
 
