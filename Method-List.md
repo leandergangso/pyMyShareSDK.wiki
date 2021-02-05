@@ -4,6 +4,7 @@
 - [Insert](#insert) - add/create data
 - [Update](#update) - edit data
 - [Delete](#delete) - delete data
+- [Method List](#method-list)
 
 ## Select
 
