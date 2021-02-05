@@ -3,31 +3,32 @@
 
 # Navigation
 
-- [Select](#select) - search for data
-- [Insert](#insert) - add/create data
-- [Update](#update) - edit data
-- [Delete](#delete) - delete data
-- [Method List](#method-list)
+> Everything is sorted alphabetically
 
-> Tip: you can also search by using the browsers builtin "find" (ctrl+f).
+These are the available:
+
+- [Methods](#available-methods)
+- [Types](#available-types)
+
+More info about each:
+
+- [Method](#method-list)
+- [Type](#type-list)
+
+> Tip.1: you can also search by using the browsers builtin "find" (ctrl+f).  
+> Tip.2: to go back to the top, select **Method List** from the sidebar on the right.
 
 ---
 
-## Select
+## Available Methods
 
-- [create_Job](#create_Job)
+- [create_job](#create_job)
 
-## Insert
+---
 
-- ...
+## Available Types
 
-## Update
-
-- ...
-
-## Delete
-
-- ...
+- [job](#job)
 
 ---
 
