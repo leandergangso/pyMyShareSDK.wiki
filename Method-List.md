@@ -3,7 +3,7 @@
 
 # Navigation
 
-> Everything is sorted alphabetically
+> Note: everything is sorted alphabetically
 
 These are the available:
 
@@ -18,19 +18,19 @@ More info about each:
 > Tip.1: you can also search by using the browsers builtin "find" (ctrl+f).  
 > Tip.2: to go back to the top, select **Method List** from the sidebar on the right.
 
----
+<br><br>
 
 ## Available Methods
 
 - [create_job](#create_job)
 
----
+<br><br>
 
 ## Available Types
 
 - [job](#job)
 
----
+<br><br>
 
 ## Method List
 
@@ -48,7 +48,7 @@ Use this method to create a new job. On success, the [Job](#job) object is retur
 | end_date          | Datetime | Optional     | End date for job                        |
 | participant_limit | Int      | Optional     | Amount of users allowed/required on job |
 
----
+<br><br>
 
 ## Type List
 
