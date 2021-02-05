@@ -1,12 +1,12 @@
 # Navigation
 
-Tip: you can also search by using the browsers builtin "find".
-
 - [Select](#select) - search for data
 - [Insert](#insert) - add/create data
 - [Update](#update) - edit data
 - [Delete](#delete) - delete data
 - [Method List](#method-list)
+
+> Tip: you can also search by using the browsers builtin "find".
 
 ## Select
 
