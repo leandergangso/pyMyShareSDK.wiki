@@ -55,10 +55,11 @@ All mentioned types are represented as JSON-objects.
 
 This object represents a job.
 
-| **Parameter** | **Type** | **Discription**                 |
-|---------------|----------|---------------------------------|
-| id            | Integer  | Unique identifier for this job. |
-| name          | String   | Name of the job                 |
-| start_date    | Datetime | Start date for job.             |
-| end_date      | Datetime | End date for job.               |
-| hours         | Datetime | The total length of job.        |
+| **Parameter** | **Type**        | **Discription**                  |
+|---------------|-----------------|----------------------------------|
+| id            | Integer         | Unique identifier for this job.  |
+| name          | String          | Name of the job                  |
+| start_date    | Datetime        | Start date for job.              |
+| end_date      | Datetime        | End date for job.                |
+| hours         | Datetime        | The total length of job.         |
+| participants  | Array of String | Lists all the participant names. |
