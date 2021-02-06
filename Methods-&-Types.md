@@ -3,8 +3,6 @@
 
 # Navigation
 
-> Note: everything is sorted alphabetically
-
 These are the available:
 
 - [Methods](#available-methods)
