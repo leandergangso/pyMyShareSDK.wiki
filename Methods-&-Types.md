@@ -15,8 +15,7 @@ More info about each:
 - [Method](#method-list)
 - [Type](#type-list)
 
-> Tip.1: you can search by using the browsers builtin "find" (ctrl+f).  
-> Tip.2: to go back to the top, select **Method $ Types** from the sidebar on the right.
+> Tip: you can search by using the browsers builtin "find" (ctrl+f).  
 
 <br><br>
 
